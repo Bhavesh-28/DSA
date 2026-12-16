@@ -1,6 +1,6 @@
 # DSA Practice in C++
 
-A small collection of C++ problem-solving notes covering arrays, strings, and different ways to approach pair and triplet sums. The source files keep earlier attempts alongside comments about possible improvements!.
+A small collection of C++ problem-solving notes covering arrays, strings, and different ways to approach pair and triplet sums. The source files keep earlier attempts alongside comments about possible improvements.
 
 ## Exercises
 
