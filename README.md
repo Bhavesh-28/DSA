@@ -2,8 +2,6 @@
 
 A small collection of C++ problem-solving notes covering arrays, strings, and different ways to approach pair and triplet sums. The source files keep earlier attempts alongside comments about possible improvements.
 
-**Current state:** all algorithm snippets are commented out. Each file has its own `main()` that returns immediately, so the programs currently take no input and produce no output.
-
 ## Exercises
 
 | File | Problem | What is in the file |
